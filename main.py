@@ -169,3 +169,7 @@ def create_config():
 
 if __name__ == '__main__':
   tf.app.run()
+
+
+def describe_run(steps, episodes):
+  return "{} steps per episode".format(steps / episodes)
